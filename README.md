@@ -1,5 +1,5 @@
 Assignment 1 – Food Suggestion App
-📌 Project Overview
+ Project Overview
 
 This Android application was developed in Android Studio using Kotlin as part of Assignment 1.
 
@@ -11,27 +11,27 @@ morning → Breakfast ideas
 afternoon → Lunch ideas
 night → Dinner ideas
 dessert → Sweet treats
-📱 Features
+ Features
 User inputs a time of day
 Displays meal suggestions
 Submit button to process input
 Reset button to clear fields
 Input validation using Toast messages
-🛠 Technologies Used
+ Technologies Used
 Kotlin
 Android Studio
 XML
 ConstraintLayout
-📂 Files Included
+ Files Included
 MainActivity.kt
 activity_main.xml
-🚀 How to Run
+ How to Run
 Open the project in Android Studio
 Run the app on an emulator or Android device
 Enter a time of day
 Click Submit
 View the meal suggestion
-📚 References (IIE Harvard Anglia Style)
+ References (IIE Harvard Anglia Style)
 
 Android Developers. 2025. Build your first app. Available at: https://developer.android.com/training/basics/firstapp [Accessed 31 March 2026].
 
